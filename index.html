@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Marco!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="confetti" class="confetti-canvas"></canvas>
+    
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <section class="hero hidden-section">
+            <h1 class="hero-title">
+                <span class="greeting">Happy Birthday</span>
+                <span class="name">Marco!</span>
+            </h1>
+            <p class="hero-subtitle">Wishing you a day filled with joy, laughter, and unforgettable moments.</p>
+            <button class="celebrate-btn" id="celebrateBtn">Celebrate!</button>
+        </section>
+
+        <section class="message hidden-section delay-1">
+            <div class="glass-card">
+                <h2>To an amazing friend,</h2>
+                <p>Welcome to your special day! Another year older, another year of incredible memories, achievements, and good times. I hope this year brings you closer to your dreams and is filled with surrounded love.</p>
+                <p>Enjoy your birthday to the fullest!</p>
+                <span class="signature">- With Love</span>
+            </div>
+        </section>
+
+        <section class="gallery hidden-section delay-2">
+            <h2>Memories Gallery</h2>
+            <div class="masonry-grid">
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1530103862676-de8892dc5943?auto=format&fit=crop&q=80&w=800" alt="Party decorations">
+                </div>
+                <!-- Adding generative placeholders -->
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1558636508-e0db3814bd1d?auto=format&fit=crop&q=80&w=800" alt="Birthday Cake">
+                </div>
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?auto=format&fit=crop&q=80&w=800" alt="Balloons">
+                </div>
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&q=80&w=800" alt="Celebrating with drinks">
+                </div>
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1464349095431-1978af1202e7?auto=format&fit=crop&q=80&w=800" alt="Sparklers">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with ❤️ to celebrate you, Marco.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
